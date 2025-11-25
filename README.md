@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Hi, I'm Peter Simona
 
-<!--
-**peterstouch/peterstouch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Web Developer and UI/UX Designer who enjoys creating clean, modern, and user-friendly websites. I run Peters Touch Creative, where I help clients bring their ideas to life through simple and effective design.
 
-Here are some ideas to get you started:
+🔧 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Web Design & Development
+
+UI/UX Design
+
+WordPress
+
+HTML, CSS, JavaScript
+
+📘 Learning
+
+Currently learning Python, React, and Node.js to build more powerful and dynamic applications.
+
+🌐 Connect
+
+Portfolio: peterstouchdesign.in
